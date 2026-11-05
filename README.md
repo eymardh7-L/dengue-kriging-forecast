@@ -1,6 +1,6 @@
 # dengue-kriging-forecast
 
-Code for the article *How recent incidence should enter small-area dengue forecasts: space–time kriging, areal models, and reporting delay* (Hernández-López, Wences, Solorio-Fernández, Herrera-Zúñiga, and Wang; submitted to *Acta Tropica*).
+Code for the article *How recent incidence should enter small-area dengue forecasts: space–time kriging, areal models, and reporting delay* (Hernández-López, Wences, Solorio-Fernández, Herrera-Zúñiga, and Wang*).
 
 The code forecasts weekly confirmed dengue cases in 2,191 Mexican municipalities one to twelve weeks ahead. The methods are space–time Poisson kriging, regression kriging with a random-forest trend that sees recent incidence, and their ensemble with horizon-specific weights learned online. They are compared with NB-BYM2 (R-INLA) and hhh4 (`surveillance`) under a rolling-origin protocol: 104 forecast dates in 2022–2025 and 16 untouched dates in 2026. The scripts in `paper/` regenerate every number, table, and figure of the article from the saved runs; the scripts in `benchmark/` regenerate the runs themselves.
 
