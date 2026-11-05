@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "dengue-kriging-forecast: code for weekly dengue forecasts in Mexican municipalities with space-time kriging and machine learning"
+type: software
+license: MIT
+authors:
+  - family-names: "Hernández-López"
+    given-names: "Eymard"
+    orcid: "https://orcid.org/0000-0002-9285-4219"
+  - family-names: "Wences"
+    given-names: "Giovanni"
+    orcid: "https://orcid.org/0000-0003-3745-2118"
+  - family-names: "Solorio-Fernández"
+    given-names: "Saúl"
+    orcid: "https://orcid.org/0000-0002-4674-852X"
+  - family-names: "Herrera-Zúñiga"
+    given-names: "Leonardo David"
+  - family-names: "Wang"
+    given-names: "Jin"
+preferred-citation:
+  type: article
+  status: submitted
+  title: "How recent incidence should enter small-area dengue forecasts: space-time kriging, areal models, and reporting delay"
+  journal: "Acta Tropica"
+  year: 2026
+  authors:
+    - family-names: "Hernández-López"
+      given-names: "Eymard"
+    - family-names: "Wences"
+      given-names: "Giovanni"
+    - family-names: "Solorio-Fernández"
+      given-names: "Saúl"
+    - family-names: "Herrera-Zúñiga"
+      given-names: "Leonardo David"
+    - family-names: "Wang"
+      given-names: "Jin"

@@ -1,0 +1,9 @@
+# Python 3.12 or later (results in the paper: Python 3.14.0). Versions used for the paper are pinned below.
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.8.0
+matplotlib==3.11.1
+SciencePlots==2.2.2
+requests==2.34.2
+# Comparators (benchmark/comparadores/*.R): R 4.6.1 with INLA 26.08.07, surveillance 1.26.1, and Matrix.
